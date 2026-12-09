@@ -160,7 +160,9 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanjaykumar6678&show_icons=true&hide_border=true&theme=radical" alt="GitHub Stats"/>
+
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=sanjaykumar6678&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats"/>
+
 
 <img width="48%" src="https://streak-stats.demolab.com?user=sanjaykumar6678&theme=radical&hide_border=true" alt="GitHub Streak"/>
 
@@ -177,7 +179,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaykumar6678&theme=redical&hide_border=true&area=true" width="95%" alt="Contribution Activity"/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjaykumar6678&theme=react-dark&bg_color=0D1117&color=FF69B4&line=EF93C4&point=F8BBD0&hide_border=true" width="95%" alt="Contribution Activity"/>
+
 
 </div>
 
