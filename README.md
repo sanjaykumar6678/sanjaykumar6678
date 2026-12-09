@@ -155,23 +155,32 @@
 
 ## 📊 GitHub Statistics
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanjaykumar6678&show_icons=true&theme=transparent&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&hide_border=true" alt="GitHub Stats">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanjaykumar6678&show_icons=true&hide_border=true&theme=radical" alt="GitHub Stats"/>
 
-<img width="48%" src="https://github-readme-streak-stats.demolab.com?user=sanjaykumar6678&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=FF69B4" alt="GitHub Streak">
+<img width="48%" src="https://streak-stats.demolab.com?user=sanjaykumar6678&theme=radical&hide_border=true" alt="GitHub Streak"/>
 
 </div>
+
+
 
 ---
 
 ## 📈 Contribution Activity
 
+
+<h2 align="center">📈 Contribution Activity</h2>
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaykumar6678&bg_color=00000000&color=FF69B4&line=EF93C4&point=F8BBD0&area=true&hide_border=true" width="95%" alt="Contribution Activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaykumar6678&theme=redical&hide_border=true&area=true" width="95%" alt="Contribution Activity"/>
 
 </div>
+
 
 ---
 
