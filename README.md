@@ -1,222 +1,236 @@
-# Sanjay-K
 
-<!-- ============================================================= -->
-<!--                      HEADER / BANNER                          -->
-<!-- ============================================================= -->
+# Sanjay K | Data Analyst
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60">
-  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Data%20into%20Meaningful%20Insights&descSize=18&descAlignY=60">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Data%20into%20Meaningful%20Insights&descSize=18&descAlignY=60">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff" width="100%" alt="Data Analyst Banner">
 </picture>
 
-<!-- ============================================================= -->
-<!--                          TITLE                                -->
-<!-- ============================================================= -->
-
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35" alt="wave">
-  Hey there, I'm Sanjay K
-</h1>
-
-<!-- ============================================================= -->
-<!--                      TYPING ANIMATION                         -->
-<!-- ============================================================= -->
+<h1>👋 Hey there, I'm Sanjay K</h1>
 
 <a href="https://github.com/sanjaykumar6678">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=50&lines=Data+Analyst+%7C+Insight+Seeker;I+turn+messy+data+into+clear+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Data+Cleaning+%7C+EDA+%7C+Dashboards+%7C+Storytelling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=50&lines=Data+Analyst+%7C+Insight+Seeker;Turning+Raw+Data+into+Business+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Data+Cleaning+%7C+EDA+%7C+Visualization" alt="Typing SVG">
 </a>
 
 <br><br>
 
-<!-- ============================================================= -->
-<!--                          BADGES                               -->
-<!-- ============================================================= -->
+<img src="https://img.shields.io/badge/Data%20Analytics-FF69B4?style=for-the-badge&logo=googleanalytics&logoColor=white">
+<img src="https://img.shields.io/github/stars/sanjaykumar6678?style=for-the-badge&logo=github&color=FF69B4">
+<img src="https://komarev.com/ghpvc/?username=sanjaykumar6678&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Analysis-FF69B4?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Analysis">
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?style=for-the-badge&logo=github&logoColor=white&color=FF69B4&labelColor=EF93C4" alt="Stars">
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=FF69B4&labelColor=EF93C4&label=PROFILE+VIEWS" alt="Views">
-</p>
+</div>
 
-<br>
+---
 
-<!-- ============================================================= -->
-<!--                         ABOUT ME                              -->
-<!-- ============================================================= -->
+## ✨ About Me
 
-<h2 align="center">✨ About Me ✨</h2>
+<img align="right" width="250" src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/main/WhatsApp%20Image%202024-12-06%20at%2014.08.34_88c718bc.jpg" alt="Sanjay">
 
-<table align="center" width="100%">
-  <tr>
-    <td width="65%" valign="middle">
-      <p>
-        👋 Hi! I'm <b>Sanjay K</b>, a passionate <b>Data Analyst</b> based in <b>[YOUR_LOCATION]</b>.
-      </p>
-      <p>
-        📊 I specialize in <b>data cleaning, exploratory data analysis, SQL querying, and interactive dashboards</b>, transforming raw data into actionable business insights.
-      </p>
-      <p>
-        🔭 Currently working on: <b>[ERP Based]</b><br>
-        🌱 Currently learning: <b>Advanced SQL, Statistics & Machine Learning basics</b><br>
-        🤝 Open to collaborating on: <b>Data analytics, dashboard & visualization projects</b><br>
-        ⚡ Fun fact: <b>[FUN_FACT]</b>
-      </p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="![sanjay](https://github.com/sanjaykumar6678/sanjaykumar6678/blob/main/WhatsApp%20Image%202024-12-06%20at%2014.08.34_88c718bc.jpg)" alt="About me illustration" width="100%" style="border-radius: 16px;">
-    </td>
-  </tr>
-</table>
+👋 Hi! I'm **Sanjay K**, a Data Analyst based in **Salem, Tamil Nadu, India**.
 
-<br>
+📊 Passionate about transforming raw data into meaningful insights and business solutions.
 
-<!-- ============================================================= -->
-<!--                        TECH STACK                             -->
-<!-- ============================================================= -->
+💼 Currently contributing as a **Data Analyst at Stackly**.
 
-<h2 align="center">🛠️ Tech Stack</h2>
+🔍 Experienced in working with data cleaning, exploratory data analysis, SQL queries, and interactive dashboards.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,sqlite,powerbi,excel,pandas,numpy,matplotlib,jupyter,git,github,vscode&perline=7" alt="Tech Stack" />
-  </a>
-</p>
+🌱 Currently improving my skills in Advanced SQL, Statistics, Python, and Machine Learning.
 
-<table align="center">
-  <tr>
-    <td align="center"><b>📌 Languages</b></td>
-    <td>Python • SQL • R</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Databases</b></td>
-    <td>MySQL • PostgreSQL • SQLite</td>
-  </tr>
-  <tr>
-    <td align="center"><b>📊 Visualization & BI</b></td>
-    <td>Power BI • Tableau • Excel • Matplotlib • Seaborn</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧮 Libraries</b></td>
-    <td>Pandas • NumPy • SciPy • Scikit-learn</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧰 Tools</b></td>
-    <td>Jupyter Notebook • Git • GitHub • VS Code • Google Sheets</td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎯 Core Skills</b></td>
-    <td>Data Cleaning • EDA • Statistical Analysis • Data Storytelling • KPI Reporting</td>
-  </tr>
-</table>
+🎯 Interested in solving real-world business problems through data analytics and visualization.
 
-<br>
+🤝 Open to collaborating on Data Analytics, Business Intelligence, and Machine Learning projects.
 
-<!-- ============================================================= -->
-<!--                       GITHUB STATS                            -->
-<!-- ============================================================= -->
+<br clear="right"/>
 
-<h2 align="center">📈 GitHub Streak</h2>
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=FF69B4&currStreakNum=F8BBD0&sideNums=F8BBD0&sideLabels=EF93C4&dates=EF93C4&background=00000000" alt="GitHub Streak" width="75%" />
-</p>
+## 🛠️ Tech Stack
 
-<h2 align="center">📊 Contribution Activity</h2>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=00000000&color=FF69B4&line=EF93C4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&radius=10" alt="Activity Graph" width="95%" />
-</p>
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=python,r,mysql" alt="Programming Languages">
 
-<br>
-<!-- ============================================================= -->
-<!--                     CONTRIBUTION SNAKE                        -->
-<!-- ============================================================= -->
+### Databases
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="Databases">
 
-<h2 align="center">🐍 Contribution Snake</h2>
+### Data Analytics & Visualization
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%">
-  </picture>
-</p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
 
-<!--
-  ===================== GITHUB ACTION SETUP =====================
-  Create the file: .github/workflows/snake.yml
+### Python Libraries
 
-  name: Generate Snake Animation
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge">
 
-  on:
-    schedule:
-      - cron: "0 0 * * *"      # runs every 24 hours
-    workflow_dispatch:
-    push:
-      branches:
-        - main
+### Tools
 
-  permissions:
-    contents: write
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Tools">
 
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      timeout-minutes: 10
-      steps:
-        - name: Generate snake SVGs
-          uses: Platane/snk/svg-only@v3
-          with:
-            github_user_name:[(https://github.com/sanjaykumar6678)]
-            outputs: |
-              dist/github-snake.svg?palette=github-light&color_snake=#FF69B4&color_dots=#F8BBD0,#F4A9CB,#EF93C4,#FF69B4,#D63384
-              dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#3a1c2b,#6b2e4d,#EF93C4,#FF69B4,#F8BBD0
+</div>
 
-        - name: Push to output branch
-          uses: crazy-max/ghaction-github-pages@v3.1.0
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  ================================================================
--->
+---
 
-<br>
+## 🚀 Featured Data Analytics Projects
 
-<!-- ============================================================= -->
-<!--                          CONNECT                              -->
-<!-- ============================================================= -->
+### 1. 🛒 Blinkit Power BI Dashboard
 
-<h2 align="center">💌 Let's Connect</h2>
+- Developed an interactive dashboard to analyze sales performance.
+- Explored product and outlet-level performance.
+- Created KPIs and business-focused visualizations.
+- Used Power Query for data transformation.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sanjayk0201/">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:[sanjay.analyst2025@gmail.com]">
-    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Tools:** Power BI, Excel, Power Query, DAX
 
-<p align="center">
-  <i>💖 Always open to conversations about data, analytics, and new opportunities!</i>
-</p>
+[View Project](https://github.com/sanjaykumar6678/Blinkit-Power-Bi-Dashboard-)
 
-<br>
+---
 
-<!-- ============================================================= -->
-<!--                          FOOTER                               -->
-<!-- ============================================================= -->
+### 2. 📉 E-Commerce Customer Churn Analysis
+
+- Analyzed customer churn patterns in an e-commerce business.
+- Explored customer behavior and retention-related factors.
+- Used SQL queries to extract meaningful insights.
+- Focused on identifying potential customer retention opportunities.
+
+**Tools:** SQL, Database Analysis
+
+[View Project](https://github.com/sanjaykumar6678/E-Commerce-Customer-Churn-Analysis-Project)
+
+---
+
+### 3. 🏥 Healthcare Excel Dashboard
+
+- Analyzed healthcare-related datasets.
+- Explored patient and healthcare data patterns.
+- Used Excel for data analysis and visualization.
+- Focused on healthcare reporting and operational insights.
+
+**Tools:** Microsoft Excel, Data Analysis, Data Visualization
+
+[View Project](https://github.com/sanjaykumar6678/Healthcare-ExcelDashboard)
+
+---
+
+### 4. 🏦 Bank Report – Power BI Project
+
+- Developed a banking analytics reporting project.
+- Focused on presenting financial data through visual reports.
+- Used Power BI for business intelligence and reporting.
+
+**Tools:** Power BI, Data Visualization
+
+[View Project](https://github.com/sanjaykumar6678/bank-report-Power-BI-Project)
+
+---
+
+### 5. 🐍 Python Capstone Projects
+
+- Worked on Python-based capstone projects.
+- Practiced data analysis and problem-solving.
+- Explored machine learning and predictive analytics concepts.
+
+**Tools:** Python, Pandas, NumPy, Machine Learning
+
+[View Project](https://github.com/sanjaykumar6678/python-capstone-projects)
+
+---
+
+### 6. 💳 Credit Card Fraud Detection
+
+- Explored machine learning approaches for detecting suspicious transactions.
+- Focused on fraud identification and prediction.
+- Studied how machine learning can support financial security.
+
+**Focus:** Machine Learning, Fraud Analytics
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanjaykumar6678&show_icons=true&theme=transparent&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&hide_border=true" alt="GitHub Stats">
+
+<img width="48%" src="https://github-readme-streak-stats.demolab.com?user=sanjaykumar6678&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=FF69B4" alt="GitHub Streak">
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaykumar6678&bg_color=00000000&color=FF69B4&line=EF93C4&point=F8BBD0&area=true&hide_border=true" width="95%" alt="Contribution Activity">
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=140&section=footer&reversal=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=140&section=footer&reversal=true">
-  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=140&section=footer&reversal=true" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%" alt="Contribution Snake">
 </picture>
+
+</div>
+
+---
+
+## 💼 Professional Focus
+
+- Data Analysis & Business Intelligence
+- Advanced SQL & Database Management
+- Python for Data Analytics
+- Power BI Dashboard Development
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- Statistical Analysis
+- Machine Learning Fundamentals
+- Business Reporting & Data Storytelling
+
+---
+
+## 💌 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sanjayk0201/">
+<img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="https://github.com/sanjaykumar6678">
+<img src="https://img.shields.io/badge/GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="mailto:sanjay.analyst2025@gmail.com">
+<img src="https://img.shields.io/badge/Email-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<br><br>
+
+💖 Always excited to learn, collaborate, and explore new opportunities in Data Analytics.
+
+**"Turning Data into Insights, and Insights into Impact."**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer" width="100%" alt="Footer">
 
 </div>
