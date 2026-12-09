@@ -1,4 +1,3 @@
-
 # Sanjay K | Data Analyst
 
 <div align="center">
@@ -33,7 +32,7 @@
 
 📊 Passionate about transforming raw data into meaningful insights and business solutions.
 
-💼 Working in Data Analytics and building practical analytics solutions.
+💼 Interested in Data Analytics and building practical analytics solutions.
 
 💻 Also involved in **Freelance Data Analytics work**, helping with data analysis, reporting and dashboard development.
 
@@ -186,9 +185,21 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
+**9. 💳 Subscription Business & Payment Analysis**
+
+- SQL-based data analytics project focused on subscription business and payment data.
+- Organized as a MySQL project.
+- Demonstrates SQL-based business data analysis.
+
+**Tools:** MySQL, SQL
+
+[View Project](https://github.com/sanjaykumar6678/Subscription-Business-Payment-Using-SQL)
+
+---
+
 ### 🐍 Python & Machine Learning Projects
 
-**9. 📱 Google Play Store Data Analytics**
+**10. 📱 Google Play Store Data Analytics**
 
 - End-to-end analysis of Google Play Store app data.
 - Data cleaning, analysis and visualization.
@@ -200,7 +211,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**10. 🤖 Machine Learning Capstone**
+**11. 🤖 Machine Learning Capstone**
 
 - Practiced data processing and exploratory analysis.
 - Worked with preprocessing and feature engineering.
@@ -212,7 +223,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**11. 🧪 Python Capstone Projects**
+**12. 🧪 Python Capstone Projects**
 
 - Worked on Python-based capstone projects.
 - Practiced data analysis and problem-solving.
@@ -223,7 +234,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**12. 📝 Python Tasks**
+**13. 📝 Python Tasks**
 
 - Practiced Python programming concepts.
 - Worked on coding exercises and tasks.
@@ -234,7 +245,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**13. 🐍 Python Mini Projects**
+**14. 🐍 Python Mini Projects**
 
 - Built small Python practice projects.
 - Practiced programming and problem-solving.
@@ -245,7 +256,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**14. 💻 Python Task – Day 1**
+**15. 💻 Python Task – Day 1**
 
 - Practiced Python fundamentals.
 - Worked on beginner-level coding exercises.
@@ -256,7 +267,7 @@ These projects demonstrate my practical learning and portfolio work in Data Anal
 
 ---
 
-**15. 📁 Sanjay K – Projects**
+**16. 📁 Sanjay K – Projects**
 
 Explore my additional project repository and work.
 
@@ -269,6 +280,7 @@ Explore my additional project repository and work.
 I am also interested in freelance analytics projects.
 
 ### Services
+
 - Data Cleaning and Transformation
 - SQL Data Analysis
 - Power BI Dashboard Development
