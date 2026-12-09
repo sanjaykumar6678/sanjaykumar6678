@@ -1,109 +1,222 @@
+# Sanjay-K
 
-## Hi there! 👋 
+<!-- ============================================================= -->
+<!--                      HEADER / BANNER                          -->
+<!-- ============================================================= -->
 
-- Welcome to Gitup Profile 
+<div align="center">
 
-![sanjay](https://github.com/sanjaykumar6678/sanjaykumar6678/blob/main/WhatsApp%20Image%202024-12-06%20at%2014.08.34_88c718bc.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60">
+  <img alt="Profile Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=240&section=header&text=Data%20Analyst&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20raw%20data%20into%20meaningful%20stories&descSize=18&descAlignY=60" width="100%">
+</picture>
 
+<!-- ============================================================= -->
+<!--                          TITLE                                -->
+<!-- ============================================================= -->
 
-## About Me 
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35" alt="wave">
+  Hey there, I'm Sanjay K
+</h1>
 
- 
- I'm Sanjay , an enthusiastic and detail-oriented aspiring Data Analyst with a strong foundation in data analysis, visualization, and storytelling. My passion lies in transforming raw data into actionable insights that drive decision-making.
+<!-- ============================================================= -->
+<!--                      TYPING ANIMATION                         -->
+<!-- ============================================================= -->
 
+<a href="https://github.com/sanjaykumar6678">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=50&lines=Data+Analyst+%7C+Insight+Seeker;I+turn+messy+data+into+clear+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Data+Cleaning+%7C+EDA+%7C+Dashboards+%7C+Storytelling" alt="Typing SVG" />
+</a>
 
-## Project
+<br><br>
 
-## Healthcare-Excel-Project
+<!-- ============================================================= -->
+<!--                          BADGES                               -->
+<!-- ============================================================= -->
 
-https://github.com/sanjaykumar6678/Healthcare-ExcelDashboard/blob/main/k.Sanjay%20HealthCare%20Project...1.xlsx
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Analysis-FF69B4?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Analysis">
+  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?style=for-the-badge&logo=github&logoColor=white&color=FF69B4&labelColor=EF93C4" alt="Stars">
+  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=FF69B4&labelColor=EF93C4&label=PROFILE+VIEWS" alt="Views">
+</p>
 
-This project focuses on analyzing healthcare data to uncover patterns, identify trends, and provide actionable insights to improve patient care and operational efficiency. The analysis is performed using Microsoft Excel, leveraging its powerful features for data cleaning, exploration, and visualization.
+<br>
 
+<!-- ============================================================= -->
+<!--                         ABOUT ME                              -->
+<!-- ============================================================= -->
 
-## Bank report power BI Project
+<h2 align="center">✨ About Me ✨</h2>
 
-https://github.com/sanjaykumar6678/bank-report-Power-BI-Project/blob/main/Bank%20Report%20Power%20Bi%20Project.pdf
+<table align="center" width="100%">
+  <tr>
+    <td width="65%" valign="middle">
+      <p>
+        👋 Hi! I'm <b>Sanjay K</b>, a passionate <b>Data Analyst</b> based in <b>[YOUR_LOCATION]</b>.
+      </p>
+      <p>
+        📊 I specialize in <b>data cleaning, exploratory data analysis, SQL querying, and interactive dashboards</b>, transforming raw data into actionable business insights.
+      </p>
+      <p>
+        🔭 Currently working on: <b>[ERP Based]</b><br>
+        🌱 Currently learning: <b>Advanced SQL, Statistics & Machine Learning basics</b><br>
+        🤝 Open to collaborating on: <b>Data analytics, dashboard & visualization projects</b><br>
+        ⚡ Fun fact: <b>[FUN_FACT]</b>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="![sanjay](https://github.com/sanjaykumar6678/sanjaykumar6678/blob/main/WhatsApp%20Image%202024-12-06%20at%2014.08.34_88c718bc.jpg)" alt="About me illustration" width="100%" style="border-radius: 16px;">
+    </td>
+  </tr>
+</table>
 
-This project involves creating an interactive and dynamic Power BI dashboard to analyze the performance of a bank across various dimensions, such as customer demographics, loan performance, branch profitability, and service usage. The dashboard provides actionable insights to support decision-making and optimize banking operations.
+<br>
 
+<!-- ============================================================= -->
+<!--                        TECH STACK                             -->
+<!-- ============================================================= -->
 
-## E-Commerce Customer Churn Analysis Project SQL
+<h2 align="center">🛠️ Tech Stack</h2>
 
-https://github.com/sanjaykumar6678/E-Commerce-Customer-Churn-Analysis-Project/blob/main/E-Commerce%20Customer%20Churn%20Analysis%20Project.sql
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,sqlite,powerbi,excel,pandas,numpy,matplotlib,jupyter,git,github,vscode&perline=7" alt="Tech Stack" />
+  </a>
+</p>
 
-This project involves analyzing customer behavior in an e-commerce business to identify factors contributing to customer churn. The primary goal is to provide actionable insights to improve customer retention strategies. The analysis is conducted using SQL for data manipulation, querying, and extracting meaningful patterns from a relational database.
+<table align="center">
+  <tr>
+    <td align="center"><b>📌 Languages</b></td>
+    <td>Python • SQL • R</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Databases</b></td>
+    <td>MySQL • PostgreSQL • SQLite</td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 Visualization & BI</b></td>
+    <td>Power BI • Tableau • Excel • Matplotlib • Seaborn</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧮 Libraries</b></td>
+    <td>Pandas • NumPy • SciPy • Scikit-learn</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Tools</b></td>
+    <td>Jupyter Notebook • Git • GitHub • VS Code • Google Sheets</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎯 Core Skills</b></td>
+    <td>Data Cleaning • EDA • Statistical Analysis • Data Storytelling • KPI Reporting</td>
+  </tr>
+</table>
 
-## Marketing Campaign Performance Insights - Python Project
+<br>
 
-https://colab.research.google.com/drive/1Stje8R8MXwRBA4oBR9DTXLn7mjISuIPL
+<!-- ============================================================= -->
+<!--                       GITHUB STATS                            -->
+<!-- ============================================================= -->
 
-📋 Project Overview
-A comprehensive data analytics project that analyzes marketing campaign performance across multiple channels to derive actionable insights and optimize marketing strategies.
+<h2 align="center">📈 GitHub Streak</h2>
 
-## ML Capstone: Advanced Credit Card Fraud Detection System
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=FF69B4&currStreakNum=F8BBD0&sideNums=F8BBD0&sideLabels=EF93C4&dates=EF93C4&background=00000000" alt="GitHub Streak" width="75%" />
+</p>
 
-🎓 Project Title
-Intelligent Real-Time Credit Card Fraud Detection using Machine Learning This capstone project focuses on building an Advanced Machine Learning System to detect fraudulent credit card transactions in real time. Fraud detection is a critical challenge for banks and financial institutions due to highly imbalanced data, evolving fraud patterns, and the need for fast, accurate predictions.
-This project applies multiple ML techniques, data balancing strategies, and model evaluation metrics to create a robust detection pipeline.
+<h2 align="center">📊 Contribution Activity</h2>
 
-https://colab.research.google.com/drive/1T7OSf_jM688Hjb-PWeV49DJrniHXvPxk?usp=sharing
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=00000000&color=FF69B4&line=EF93C4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&radius=10" alt="Activity Graph" width="95%" />
+</p>
 
-## Build Real time Google Play store data analytics - python
+<br>
+<!-- ============================================================= -->
+<!--                     CONTRIBUTION SNAKE                        -->
+<!-- ============================================================= -->
 
-http://localhost:8888/notebooks/Google%20playstore%20Analysis.ipynb
+<h2 align="center">🐍 Contribution Snake</h2>
 
-This repository contains my Data Analyst training certificate from NullClass, along with project files completed during the program. The certification reflects hands-on skills in data cleaning, preprocessing, visualization, and exploratory data analysis using Python.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%">
+  </picture>
+</p>
 
-## What This Certification Covers
+<!--
+  ===================== GITHUB ACTION SETUP =====================
+  Create the file: .github/workflows/snake.yml
 
-Python for Data Analysis
+  name: Generate Snake Animation
 
-Data Cleaning & Preprocessing
+  on:
+    schedule:
+      - cron: "0 0 * * *"      # runs every 24 hours
+    workflow_dispatch:
+    push:
+      branches:
+        - main
 
-Exploratory Data Analysis (EDA)
+  permissions:
+    contents: write
 
-Handling missing values & data inconsistencies
+  jobs:
+    generate:
+      runs-on: ubuntu-latest
+      timeout-minutes: 10
+      steps:
+        - name: Generate snake SVGs
+          uses: Platane/snk/svg-only@v3
+          with:
+            github_user_name:[(https://github.com/sanjaykumar6678)]
+            outputs: |
+              dist/github-snake.svg?palette=github-light&color_snake=#FF69B4&color_dots=#F8BBD0,#F4A9CB,#EF93C4,#FF69B4,#D63384
+              dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#3a1c2b,#6b2e4d,#EF93C4,#FF69B4,#F8BBD0
 
-Data visualization using Matplotlib
+        - name: Push to output branch
+          uses: crazy-max/ghaction-github-pages@v3.1.0
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  ================================================================
+-->
 
-Real-time dataset analysis
+<br>
 
-Converting raw data into actionable insights
+<!-- ============================================================= -->
+<!--                          CONNECT                              -->
+<!-- ============================================================= -->
 
+<h2 align="center">💌 Let's Connect</h2>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanjayk0201/">
+    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:[sanjay.analyst2025@gmail.com]">
+    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-📋 Executive Summary
-A comprehensive machine learning system that detects fraudulent credit card transactions in real-time with high accuracy, minimizing financial losses while maintaining excellent customer experience through reduced false positives.
+<p align="center">
+  <i>💖 Always open to conversations about data, analytics, and new opportunities!</i>
+</p>
 
-🎯 Business Impact
-Financial Institutions: Prevent millions in fraudulent losses annually
-Customers: Enhanced security with minimal transaction interruptions
-Regulatory: Compliance with financial security standards and anti-fraud regulations
+<br>
 
+<!-- ============================================================= -->
+<!--                          FOOTER                               -->
+<!-- ============================================================= -->
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=140&section=footer&reversal=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=140&section=footer&reversal=true">
+  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=140&section=footer&reversal=true" width="100%">
+</picture>
 
-
-## Education and certifications
-
--  Bachelor of Commerce (B.Com)
--  Master Of Business Administrition (MBA) HR/ Marketing
--  Certification in Data Science & Machine Learning : Illinois Tech US                                 
--  Data Science & Machine Learning : Entri Elevate                                                                 
-
-## Skills
-
--  Programming Languages : python,machine learning,SQL
--  Data analysis Tool : pandas,Numpy,Excel
--  Data Visuvalization : Power BI
--  Other Tools : Github, Jupyter notebook
-
-## Hobbies
-
-- learning tech updates
-- Discussing self-improvement and motivation
-- Learning books
-
-Thank You Visiting my Github portfolio ! I am always open to new opprtunities and collaboration
-
-
+</div>
