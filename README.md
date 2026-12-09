@@ -12,7 +12,7 @@
 <h1>👋 Hey there, I'm Sanjay K</h1>
 
 <a href="https://github.com/sanjaykumar6678">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=50&lines=Data+Analyst+%7C+Insight+Seeker;Turning+Raw+Data+into+Business+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Data+Cleaning+%7C+EDA+%7C+Visualization" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&height=50&lines=Data+Analyst+%7C+Insight+Seeker;Freelance+Data+Analyst;Turning+Raw+Data+into+Business+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel" alt="Typing SVG">
 </a>
 
 <br><br>
@@ -33,15 +33,17 @@
 
 📊 Passionate about transforming raw data into meaningful insights and business solutions.
 
-💼 Currently contributing as a **Data Analyst at Stackly**.
+💼 Working in Data Analytics and building practical analytics solutions.
 
-🔍 Experienced in working with data cleaning, exploratory data analysis, SQL queries, and interactive dashboards.
+💻 Also involved in **Freelance Data Analytics work**, helping with data analysis, reporting and dashboard development.
 
-🌱 Currently improving my skills in Advanced SQL, Statistics, Python, and Machine Learning.
+🔍 Interested in data cleaning, exploratory data analysis, SQL queries and interactive dashboards.
 
-🎯 Interested in solving real-world business problems through data analytics and visualization.
+🌱 Currently improving my skills in Advanced SQL, Statistics, Python and Machine Learning.
 
-🤝 Open to collaborating on Data Analytics, Business Intelligence, and Machine Learning projects.
+🎯 Focused on solving business problems through data analytics and visualization.
+
+🤝 Open to collaborating on Data Analytics and Business Intelligence projects.
 
 <br clear="right"/>
 
@@ -52,9 +54,11 @@
 <div align="center">
 
 ### Programming Languages
+
 <img src="https://skillicons.dev/icons?i=python,r,mysql" alt="Programming Languages">
 
 ### Databases
+
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="Databases">
 
 ### Data Analytics & Visualization
@@ -80,12 +84,63 @@
 
 ## 🚀 Featured Data Analytics Projects
 
-### 1. 🛒 Blinkit Power BI Dashboard
+These projects demonstrate my practical learning and portfolio work in Data Analytics, SQL, Python and Business Intelligence.
+
+### 📊 Power BI & Business Intelligence Projects
+
+**1. 🏦 Banking Credit Risk Analytics**
+
+- Banking credit risk analysis dashboard.
+- Developed using Microsoft Power BI.
+- Focused on exploring credit risk data.
+
+**Tools:** Power BI
+
+[View Project](https://github.com/sanjaykumar6678/banking-credit-risk-analytics)
+
+---
+
+**2. 🎧 IT Service Desk Analytics**
+
+- Analyzed IT service desk performance.
+- Focused on SLA and service operations.
+- Built interactive Power BI reports.
+
+**Tools:** Power BI
+
+[View Project](https://github.com/sanjaykumar6678/it-service-desk-analytics)
+
+---
+
+**3. 📦 Supply Chain & Inventory Performance Intelligence**
+
+- Analyzed supply chain and inventory performance.
+- Explored inventory, suppliers and warehouse information.
+- Developed interactive business intelligence reports.
+
+**Tools:** Power BI
+
+[View Project](https://github.com/sanjaykumar6678/supply-chain-inventory-analytics)
+
+---
+
+**4. 📡 Telecom Customer Network Revenue Intelligence**
+
+- Analyzed telecom customer, network and revenue data.
+- Used Excel and Power BI.
+- Focused on customer and business performance insights.
+
+**Tools:** Excel, Power BI
+
+[View Project](https://github.com/sanjaykumar6678/Telecom-customer-network-revenue)
+
+---
+
+**5. 🛒 Blinkit Power BI Dashboard**
 
 - Developed an interactive dashboard to analyze sales performance.
 - Explored product and outlet-level performance.
 - Created KPIs and business-focused visualizations.
-- Used Power Query for data transformation.
 
 **Tools:** Power BI, Excel, Power Query, DAX
 
@@ -93,12 +148,37 @@
 
 ---
 
-### 2. 📉 E-Commerce Customer Churn Analysis
+**6. 🏦 Bank Report – Power BI Project**
 
-- Analyzed customer churn patterns in an e-commerce business.
+- Developed a banking analytics reporting project.
+- Presented financial data through visual reports.
+- Used Power BI for business intelligence.
+
+**Tools:** Power BI
+
+[View Project](https://github.com/sanjaykumar6678/bank-report-Power-BI-Project)
+
+---
+
+**7. 🏥 Healthcare Excel Dashboard**
+
+- Analyzed healthcare-related datasets.
+- Explored patient and healthcare data patterns.
+- Used Excel for reporting and visualization.
+
+**Tools:** Microsoft Excel
+
+[View Project](https://github.com/sanjaykumar6678/Healthcare-ExcelDashboard)
+
+---
+
+### 🗄️ SQL & Data Analysis Projects
+
+**8. 📉 E-Commerce Customer Churn Analysis**
+
+- Analyzed customer churn patterns.
 - Explored customer behavior and retention-related factors.
-- Used SQL queries to extract meaningful insights.
-- Focused on identifying potential customer retention opportunities.
+- Used SQL queries to extract insights.
 
 **Tools:** SQL, Database Analysis
 
@@ -106,103 +186,95 @@
 
 ---
 
-### 3. 🏥 Healthcare Excel Dashboard
+### 🐍 Python & Machine Learning Projects
 
-- Analyzed healthcare-related datasets.
-- Explored patient and healthcare data patterns.
-- Used Excel for data analysis and visualization.
-- Focused on healthcare reporting and operational insights.
+**9. 📱 Google Play Store Data Analytics**
 
-**Tools:** Microsoft Excel, Data Analysis, Data Visualization
+- End-to-end analysis of Google Play Store app data.
+- Data cleaning, analysis and visualization.
+- Explored ratings and app-related patterns.
 
-[View Project](https://github.com/sanjaykumar6678/Healthcare-ExcelDashboard)
+**Tools:** Python, Jupyter Notebook
 
----
-
-### 4. 🏦 Bank Report – Power BI Project
-
-- Developed a banking analytics reporting project.
-- Focused on presenting financial data through visual reports.
-- Used Power BI for business intelligence and reporting.
-
-**Tools:** Power BI, Data Visualization
-
-[View Project](https://github.com/sanjaykumar6678/bank-report-Power-BI-Project)
+[View Project](https://github.com/sanjaykumar6678/Google-Play-Store-Data-Analytics-using-Python)
 
 ---
 
-### 5. 🐍 Python Capstone Projects
+**10. 🤖 Machine Learning Capstone**
+
+- Practiced data processing and exploratory analysis.
+- Worked with preprocessing and feature engineering.
+- Explored model training and evaluation.
+
+**Tools:** Python, Machine Learning
+
+[View Project](https://github.com/sanjaykumar6678/Machine-Learning-Capstone)
+
+---
+
+**11. 🧪 Python Capstone Projects**
 
 - Worked on Python-based capstone projects.
 - Practiced data analysis and problem-solving.
-- Explored machine learning and predictive analytics concepts.
 
-**Tools:** Python, Pandas, NumPy, Machine Learning
+**Tools:** Python
 
 [View Project](https://github.com/sanjaykumar6678/python-capstone-projects)
 
 ---
 
-### 6. 💳 Credit Card Fraud Detection
+**12. 📝 Python Tasks**
 
-- Explored machine learning approaches for detecting suspicious transactions.
-- Focused on fraud identification and prediction.
-- Studied how machine learning can support financial security.
+- Practiced Python programming concepts.
+- Worked on coding exercises and tasks.
 
-**Focus:** Machine Learning, Fraud Analytics
+**Tools:** Python
 
----
-
-## 📊 GitHub Statistics
-
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=sanjaykumar6678&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats"/>
-
-
-<img width="48%" src="https://streak-stats.demolab.com?user=sanjaykumar6678&theme=radical&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
-
+[View Project](https://github.com/sanjaykumar6678/Python_Tasks-)
 
 ---
 
-## 📈 Contribution Activity
+**13. 🐍 Python Mini Projects**
 
+- Built small Python practice projects.
+- Practiced programming and problem-solving.
 
-<h2 align="center">📈 Contribution Activity</h2>
+**Tools:** Python
 
-<div align="center">
-
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjaykumar6678&theme=react-dark&bg_color=0D1117&color=FF69B4&line=EF93C4&point=F8BBD0&hide_border=true" width="95%" alt="Contribution Activity"/>
-
-
-</div>
-
+[View Project](https://github.com/sanjaykumar6678/Python-mini-project)
 
 ---
 
-## 🐍 Contribution Snake
+**14. 💻 Python Task – Day 1**
 
+- Practiced Python fundamentals.
+- Worked on beginner-level coding exercises.
 
-<h2 align="center">🐍 Contribution Snake</h2>
+**Tools:** Python
 
-<div align="center">
+[View Project](https://github.com/sanjaykumar6678/Python-Task-day-1-)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%" alt="Contribution Snake">
-</picture>
+---
 
-</div>
+**15. 📁 Sanjay K – Projects**
 
+Explore my additional project repository and work.
+
+[View Repository](https://github.com/sanjaykumar6678/Sanjay-K)
+
+---
+
+## 💼 Freelance Data Analytics
+
+I am also interested in freelance analytics projects.
+
+### Services
+- Data Cleaning and Transformation
+- SQL Data Analysis
+- Power BI Dashboard Development
+- Excel Data Analysis
+- Business Reporting
+- Data Visualization
 
 ---
 
@@ -215,8 +287,44 @@
 - Data Cleaning & Transformation
 - Exploratory Data Analysis
 - Statistical Analysis
-- Machine Learning Fundamentals
 - Business Reporting & Data Storytelling
+- Freelance Data Analytics
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=sanjaykumar6678&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats"/>
+
+<img width="48%" src="https://streak-stats.demolab.com?user=sanjaykumar6678&theme=radical&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjaykumar6678&theme=react-dark&bg_color=0D1117&color=FF69B4&line=EF93C4&point=F8BBD0&hide_border=true" width="95%" alt="Contribution Activity"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/sanjaykumar6678/sanjaykumar6678/output/github-snake.svg" width="100%" alt="Contribution Snake">
+</picture>
+
+</div>
 
 ---
 
@@ -238,7 +346,7 @@
 
 <br><br>
 
-💖 Always excited to learn, collaborate, and explore new opportunities in Data Analytics.
+💖 Always excited to learn, collaborate and explore new opportunities in Data Analytics.
 
 **"Turning Data into Insights, and Insights into Impact."**
 
